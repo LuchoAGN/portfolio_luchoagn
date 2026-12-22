@@ -3,44 +3,41 @@ import ExperienceItem from "./ExperienceItem.astro";
 
 const EXPERIENCE = [
   {
-    date: "Marzo de 2022",
-    title: "Principal Frontend Engineer",
-    company: "SFI SAS",
-    description: `Responsable en Fronend de la plataforma Safered, componentes y funcionalidad. Todo el apartado de frontend
-        fue realizado con la tecnologia Vue.js.`,
-    link: '#'
+    date: "Abril de 2026 - Actualidad",
+    title: "Advanced Software Engineer",
+    company: "Simetrik",
+    description:
+      "Desarrollo soluciones backend con Python, Django y Django REST framework que optimizan procesos y mejoran la eficiencia de la empresa.",
   },
   {
-    date: "Agosto de 2022",
-    title: "Principal FullStack Engineer (SafeShop)",
-    company: "SFI SAS",
-    description: `
-        Como Ingeniero FullStack Principal en SFI SAS para el proyecto SafeShop, lidere el desarrollo integral de nuestras 
-        soluciones tecnológicas. Desde el backend hasta el frontend, mi mision fue crear una plataforma segura y eficiente 
-        para la tienda online de SFI SAS. Implementando integraciones clave, como la pasarela de pagos con Wompi, 
-        asegurando transacciones seguras y fluidas para los clientes. Con herramientas como FastAPI para el backend y 
-        una combinación de Atro+ReactJS para el frontend, colaboracion estrecha entre el equipo para 
-        garantizar una experiencia de usuario excepcional.`,
-    link: '#'
+    date: "Desde noviembre de 2025",
+    title: "Software Engineer",
+    company: "Simetrik",
+    description:
+      "Desarrollo de software y resolución de problemas complejos dentro del equipo de ingeniería.",
   },
   {
-    date: "Diciembre de 2023",
-    title: "Principal FullStack Engineer (Saferut)",
+    date: "Desde octubre de 2024",
+    title: "Back-end Developer",
+    company: "Simetrik",
+    description:
+      "Desarrollo backend con Python, Django y Django REST framework.",
+  },
+  {
+    date: "Marzo de 2022 - Septiembre de 2024",
+    title: "Desarrollador web",
     company: "SFI SAS",
-    description: `Lider de desarrollo para la aplicaciones web Saferut. Con experiencia en tecnologías como FastAPI 
-        para el backend y Atro+ReactJS para el frontend, se crearon soluciones sólidas y 
-        atractivas. Trabajando en estrecha colaboración con el equipo, garantizando que la aplicacion
-        sea consistentes, intuitiva y de alta calidad.`,
-    link: '#'
-  }
+    description:
+      "Desarrollo full stack de tres plataformas: el frontend de Safered con Vue.js; SafeShop, la tienda en línea de la empresa, con pagos a través de Wompi; y Saferut, donde lideré el desarrollo. SafeShop y Saferut se construyeron con FastAPI en el backend y Astro con React en el frontend.",
+  },
 ];
 ---
 
 <ol class="relative mt-16">
   {
-    EXPERIENCE.map(experiencie =>(
+    EXPERIENCE.map((experience) => (
         <li>
-            <ExperienceItem {...experiencie}/>    
+            <ExperienceItem {...experience}/>    
         </li>
     ))
   }

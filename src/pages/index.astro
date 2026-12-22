@@ -6,17 +6,15 @@ import Projects from "../components/Projects.astro";
 import SectionContainer from "../components/SectionContainer.astro";
 import BriefCase from "../icons/BriefCase.astro";
 import Code from "../icons/Code.astro";
+import Education from "../components/Education.astro";
+import School from "../icons/School.astro";
 import AboutMe from "../components/AboutMe.astro";
 import ProfileCheck from "../icons/ProfileCheck.astro";
 ---
 
 <Layout
-  title="Porfolio de luchoagn - Desarrollador y Programador Web con 2 años de experiencia"
-  description=`¡Hola! Soy Luis Garcia, un desarrollador web apasionado con experiencia en la creación de soluciones 
-  digitales de alto impacto. Especializado en tecnologías como HTML5, CSS3, JavaScript y frameworks como React, Vue.js y 
-  Astro, estoy listo para impulsar tu proyecto hacia el éxito. Con un enfoque centrado en la calidad y la eficiencia, 
-  estoy comprometido a ofrecer resultados excepcionales y una experiencia de usuario inigualable. ¡Contáctame hoy y 
-  llevemos tu proyecto al siguiente nivel!`
+  title="Luis Garcia | Software Engineer - Python, Go y AWS"
+  description="Portafolio de Luis Garcia, Advanced Software Engineer en Simetrik con más de 4 años de experiencia. Desarrollo backend con Python, Django, FastAPI, Go y AWS."
 >
   <main class="px-4">
     <SectionContainer class="py-16 md:py-36">
@@ -38,6 +36,14 @@ import ProfileCheck from "../icons/ProfileCheck.astro";
       Proyectos
     </h2>
     <Projects />
+  </SectionContainer>
+
+  <SectionContainer id="education" class="py-12">
+    <h2 class="text-3xl font-semibold mb-4 flex gap-x-3 items-center">
+      <School class="size-7" />
+      Formación
+    </h2>
+    <Education />
   </SectionContainer>
 
   <SectionContainer id="about" class="py-12">

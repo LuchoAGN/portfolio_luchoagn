@@ -1,0 +1,28 @@
+---
+import ExperienceItem from "./ExperienceItem.astro";
+
+const EDUCATION = [
+  {
+    date: "2016 - Octubre de 2022",
+    title: "Ingeniería de Sistemas",
+    company: "Universidad de Córdoba",
+    description: "Formación profesional en ingeniería de sistemas en Colombia.",
+  },
+  {
+    date: "Enero de 2025",
+    title: "Cursos de Python y FastAPI",
+    company: "Platzi",
+    description: "Certificados del Curso de Python y del Curso de FastAPI.",
+  },
+];
+---
+
+<ol class="relative mt-16">
+  {
+    EDUCATION.map((item) => (
+      <li>
+        <ExperienceItem {...item} />
+      </li>
+    ))
+  }
+</ol>
