@@ -2,3 +2,10 @@
 
 /* El tema se controla con la clase .dark (ver ThemeToggle.astro) */
 @custom-variant dark (&:where(.dark, .dark *));
+
+/* Tailwind 4 ya no pone el cursor de mano en los botones */
+@layer base {
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
