@@ -1,9 +1,10 @@
-FROM node:lts AS build
+FROM node:24-alpine AS build
 WORKDIR /app
-COPY package*.json ./
-RUN npm install
+RUN npm install -g pnpm@10
+COPY package.json pnpm-lock.yaml ./
+RUN pnpm install --frozen-lockfile
 COPY . .
-RUN npm run build
+RUN pnpm run build
 
 FROM nginx:alpine AS runtime
 COPY ./nginx/nginx.conf /etc/nginx/nginx.conf
