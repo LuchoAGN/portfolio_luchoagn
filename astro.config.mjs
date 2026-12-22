@@ -1,8 +1,12 @@
-import { defineConfig } from 'astro/config';
-
-import tailwind from "@astrojs/tailwind";
+import { defineConfig } from "astro/config";
+import tailwindcss from "@tailwindcss/vite";
 
 // https://astro.build/config
 export default defineConfig({
-  integrations: [tailwind()]
+  site: "https://luchoagn.com",
+  // Conserva los espacios entre elementos en línea (Astro 7 los elimina por defecto).
+  compressHTML: true,
+  vite: {
+    plugins: [tailwindcss()],
+  },
 });

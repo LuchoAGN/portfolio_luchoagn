@@ -1,4 +1,5 @@
 ---
+import Avatar from "./Avatar.astro"
 import ThemeToggle from "./ThemeToggle.astro"
 
 const navItems = [
@@ -25,7 +26,7 @@ const navItems = [
 ]
 ---
 <header class="z-10 flex justify-center lg:justify-between items-center py-5 w-full xl:w-[1120px] mx-auto">
-    <img class="rounded-full size-12 hidden lg:block" src="https://avatars.githubusercontent.com/u/44987778?s=400&u=116f05c42e8137375199219cea8c64a66ce3047f&v=4" alt="lucho-photo">
+    <Avatar size={48} class="rounded-full size-12 hidden lg:block" />
 
     <nav
     class="lg:left-[600px] xl:left-[900px] fixed flex px-3 text-sm font-medium rounded-full text-gray-600 dark:text-gray-200 justify-center items-center"
@@ -88,6 +89,8 @@ const navItems = [
 </script>
 
 <style>
+  @reference "../styles/global.css";
+
   nav {
     animation: nav-shadown 1s linear both;
     animation-timeline: scroll();
@@ -96,7 +99,7 @@ const navItems = [
 
   @keyframes nav-shadown {
     to {
-      @apply shadow-lg ring-1 backdrop-blur dark:bg-gray-800/90 bg-white/50 ring-white/10;
+      @apply shadow-lg ring-1 backdrop-blur-sm dark:bg-gray-800/90 bg-white/50 ring-white/10;
     }
   }
 </style>

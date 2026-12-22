@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* El tema se controla con la clase .dark (ver ThemeToggle.astro) */
+@custom-variant dark (&:where(.dark, .dark *));
