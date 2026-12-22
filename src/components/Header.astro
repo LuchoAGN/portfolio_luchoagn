@@ -89,17 +89,29 @@ const navItems = [
 </script>
 
 <style>
-  @reference "../styles/global.css";
-
   nav {
     animation: nav-shadown 1s linear both;
-    animation-timeline: scroll();
-    animation-range: 0 100px;
   }
 
+  /* En un bloque aparte: si va junto a `animation`, el minificador los une en
+     una abreviatura que el navegador descarta y la barra pierde el fondo. */
+  @supports (animation-timeline: scroll()) {
+    nav {
+      animation-timeline: scroll();
+      animation-range: 0 100px;
+    }
+  }
+
+  /* CSS normal: con @apply aquí dentro, el build elimina la animación entera. */
   @keyframes nav-shadown {
     to {
-      @apply shadow-lg ring-1 backdrop-blur-sm dark:bg-gray-800/90 bg-white/50 ring-white/10;
+      background-color: rgb(255 255 255 / 0.5);
+      box-shadow:
+        0 0 0 1px rgb(255 255 255 / 0.1),
+        0 10px 15px -3px rgb(0 0 0 / 0.1),
+        0 4px 6px -4px rgb(0 0 0 / 0.1);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
     }
   }
 </style>
